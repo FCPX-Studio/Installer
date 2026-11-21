@@ -1,12 +1,6 @@
 {
-  "productId": "com.votresociete.depthstudio",
+  "productId": "com.fcpxstudio.DepthStudio",
   "displayName": "Depth Studio",
-  "majorVersion": 1,
-  "license": {
-    "apiBaseURL": "https://api.votresociete.com",
-    "publicKey": "k2lHMTD9NH69GbgC0swpwNqy6eL6FuFo5/+iByA0M+w=",
-    "appGroupIdentifier": "7PZAH8AHT4.com.fcpxstudio"
-  },
   "hostApp": {
     "source": "Payload/DepthStudio.app"
   },

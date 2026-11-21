@@ -13,7 +13,7 @@
   "packages": [
     {
       "kind": "local",
-      "path": "../StudioKit",
+      "path": "../../Packages/FCPXStudioInstallerKit",
     },
   ],
   "files": [
@@ -52,11 +52,12 @@
       ],
       "package-product-members": [
         {
-          "package": "StudioKit",
+          "product-name": "StudioActivation",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
           "product-name": "StudioInstallKit",
           "build-phase": { "build-phase": "frameworks" },
         }, {
-          "package": "StudioKit",
           "product-name": "StudioInstallerUI",
           "build-phase": { "build-phase": "frameworks" },
         },
