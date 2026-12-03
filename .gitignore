@@ -10,11 +10,13 @@ xcuserdata/
 *.xccheckout
 
 ### Xcode Patch ###
-*.xcodeproj/*
-!*.xcodeproj/project.pbxproj
-!*.xcodeproj/xcshareddata/
-!*.xcodeproj/project.xcworkspace/
-!*.xcworkspace/contents.xcworkspacedata
+# "**/" so the rules apply at any depth, not just the repo root
+**/*.xcodeproj/*
+!**/*.xcodeproj/project.pbxproj
+!**/*.xcodeproj/project.xcproj
+!**/*.xcodeproj/xcshareddata/
+!**/*.xcodeproj/project.xcworkspace/
+!**/*.xcworkspace/contents.xcworkspacedata
 /*.gcno
 **/xcshareddata/WorkspaceSettings.xcsettings
 
@@ -31,6 +33,13 @@ DerivedData/
 *.ipa
 *.pkg
 *.dmg
+
+### Index stores / stray build output ###
+-Xcc/
+**/Index.noindex/
+
+### Release builds (large) ###
+Releases/
 
 ### Installer payload (generated, large) ###
 StudioInstaller/Payload/

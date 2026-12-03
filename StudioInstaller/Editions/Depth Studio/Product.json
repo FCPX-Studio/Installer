@@ -1,17 +1,14 @@
 {
   "productId": "com.fcpxstudio.DepthStudio",
   "displayName": "Depth Studio",
+  "hosts": ["finalCutPro", "motion"],
   "hostApp": {
-    "source": "Payload/DepthStudio.app"
+    "source": "Payload/Depth Studio.app"
   },
   "motionTemplates": [
     {
       "source": "Payload/Motion Templates/Effects/Depth Studio",
       "destination": "Effects.localized/Depth Studio"
-    },
-    {
-      "source": "Payload/Motion Templates/Transitions/Depth Transitions",
-      "destination": "Transitions.localized/Depth Transitions"
     }
   ],
   "licenseAgreementResource": null

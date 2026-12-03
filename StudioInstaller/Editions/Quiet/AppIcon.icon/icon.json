@@ -1,0 +1,91 @@
+{
+  "features" : [
+    "refractivity",
+    "specular-location"
+  ],
+  "fill" : "system-dark",
+  "groups" : [
+    {
+      "blend-mode" : "normal",
+      "blur-material" : 0.5,
+      "layers" : [
+        {
+          "fill" : {
+            "linear-gradient" : [
+              "display-p3:0.36863,0.61961,1.00000,1.00000",
+              "srgb:0.36863,0.61961,1.00000,0.54000"
+            ]
+          },
+          "image-name" : "Glyph.svg",
+          "name" : "Glyph"
+        }
+      ],
+      "lighting" : "individual",
+      "name" : "Glyph",
+      "opacity" : 1,
+      "position" : {
+        "scale" : 1,
+        "translation-in-points" : [
+          0,
+          0
+        ]
+      },
+      "refractivity" : {
+        "depth" : 0.494609375,
+        "enabled" : true,
+        "strength" : -1
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "specular" : "inside",
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.8
+      }
+    },
+    {
+      "blend-mode" : "normal",
+      "layers" : [
+        {
+          "blend-mode" : "hard-light",
+          "image-name" : "Halo.svg",
+          "name" : "Halo",
+          "opacity" : 0.9
+        },
+        {
+          "blend-mode" : "normal",
+          "fill" : {
+            "solid" : "gray:0.70950,1.00000"
+          },
+          "image-name" : "depth-studio-grille.svg",
+          "name" : "Grid",
+          "opacity" : 0.3,
+          "position" : {
+            "scale" : 3,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "name" : "Grid",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "specular" : false,
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.3
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : [
+      "macOS"
+    ]
+  }
+}

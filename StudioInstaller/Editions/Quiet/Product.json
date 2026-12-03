@@ -1,0 +1,10 @@
+{
+  "productId": "com.fcpxstudio.Quiet",
+  "displayName": "Quiet",
+  "hosts": ["finalCutPro"],
+  "hostApp": {
+    "source": "Payload/Quiet.app"
+  },
+  "motionTemplates": [],
+  "licenseAgreementResource": null
+}
